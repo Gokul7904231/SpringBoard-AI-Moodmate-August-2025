@@ -1,0 +1,48 @@
+
+====================== NLP Setup & Run Commands ======================
+
+🔹 Conda & Environment Setup
+--------------------------------------------------
+# 1. Create Python 3.11 environment
+conda create -n py311 python=3.11 -y
+
+# 2. Activate the environment
+conda activate py311
+
+# 3. Deactivate environment (when done)
+conda deactivate
+
+# 4. Update conda (optional but recommended)
+conda update -n base -c defaults conda
+
+
+🔹 Install Libraries
+--------------------------------------------------
+# Install gensim inside py311 environment
+pip install gensim
+
+# (Optional) Install Jupyter Notebook if needed
+pip install notebook
+
+
+🔹 Quick Tests
+--------------------------------------------------
+# Test if gensim works
+python -c "from gensim.models import Word2Vec; print('✅ gensim imported successfully!')"
+
+# Launch Jupyter (if installed)
+jupyter notebook
+
+
+🔹 Running Python Scripts
+--------------------------------------------------
+# Move to your project folder
+cd Downloads\Moodmate\Moodmate\nlp
+
+# Run a Python script (example: 10.py)
+python 10.py
+
+# Run another script
+python 13.py
+
+======================================================================
